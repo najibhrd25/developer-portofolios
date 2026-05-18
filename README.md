@@ -1,13 +1,15 @@
-# Developer Portfolios
+# 🌟 Curated Developer Portfolios
 
-A list of developer portfolios for your inspiration
+> A handpicked collection of stellar developer portfolios, interactive resumes, and personal websites to spark your creative inspiration. Curated and maintained by **[Najib](https://github.com/najibhrd25)**.
 
-Have you built a portfolio? Are you proud of it?! Open a [PR](./CONTRIBUTING.md) to this repo and let's showcase your work! Refer to the [CONTRIBUTING](./CONTRIBUTING.md) file for direction.
+---
 
-This repo was inspired by [Ali Spittel's](https://twitter.com/ASpittel) tweet
-[<img width="597" alt="Portfolio" src="https://user-images.githubusercontent.com/7671983/64871043-bab42880-d644-11e9-8e87-4a98d06339c9.png">](https://twitter.com/ASpittel/status/1171604728951779328)
+### 🎨 Why this collection?
+When building your personal brand as a developer, the design, responsiveness, and unique UX of your portfolio make all the difference. This repository is a playground of inspiration, showcasing exceptional layouts, typography, 3D experiences, and creative engineering.
 
-Hopefully this repo can serve as a source of inspiration for your portfolio!
+*Originally inspired by [Ali Spittel's](https://twitter.com/ASpittel) tweet and adapted from [AayushBharti/developer-portfolios](https://github.com/AayushBharti/developer-portfolios).*
+
+---
 
 ## Current Portfolio Count: 852
 
