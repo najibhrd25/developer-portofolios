@@ -7,7 +7,7 @@
 ### 🎨 Why this collection?
 When building your personal brand as a developer, the design, responsiveness, and unique UX of your portfolio make all the difference. This repository is a playground of inspiration, showcasing exceptional layouts, typography, 3D experiences, and creative engineering.
 
-*Originally inspired by [Ali Spittel's](https://twitter.com/ASpittel) tweet and adapted from [AayushBharti/developer-portfolios](https://github.com/AayushBharti/developer-portfolios).*
+*Daftar ini dikompilasi secara khusus dari berbagai referensi website developer terbaik di seluruh dunia untuk memudahkan pencarian inspirasi desain.*
 
 ---
 
