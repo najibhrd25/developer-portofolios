@@ -250,6 +250,7 @@ When building your personal brand as a developer, the design, responsiveness, an
 - [Darshan Vasani 2](https://dpvasani56.vercel.app/)
 - [David Hérault](https://dherault.com)
 - [Davide Santangelo](https://davidesantangelo.com)
+- [Dealova Nabila](https://dealovaa.space) [Frontend Developer]
 - [Debasish Dutta](https://debasishdutta.is-a.dev)
 - [Deepak Singh](https://deepaksingh.vercel.app)
 - [Delba](https://delba.dev)
